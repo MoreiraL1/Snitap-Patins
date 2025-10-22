@@ -1,0 +1,43 @@
+*, *::after, *::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+
+  /*cores*/
+  /*marca*/
+  --snitap-sun: #FFCD1E;
+  --snitap-sky-mid: #06B6D4;
+  --snitap-sky-light: #67E8F9;
+  --snitap-joy-mid: #DB2777;
+  --snitap-joy-light: #F472B6;
+  --snitap-leaf-mid: #16A34A;
+
+  /*base*/
+  --text: #000000;
+  --highlight: #000000;
+  --background: #FAFAFA;
+
+  /*tipografia*/
+  --font-syne: 'syne', 'sans-serif';
+  --font-montserrat: 'montserrat', 'sans-serif';
+  --font-inter: 'inter', 'sans-serif';
+
+  --text-h1: 700 4rem/125% var(--font-syne);
+  --text-h2: 700 2.5rem/120% var(--font-syne);
+  --button-label: 500 1rem/150% var(--font-montserrat);
+  --text-span: 500 .875rem/150% var(--font-montserrat)
+}
+
+html {
+  font: var(--button-label)
+}
+
+h1 {
+  font: var(--text-h1);
+}
+h2{
+  font:var(--text-h2);
+}
