@@ -1,0 +1,12 @@
+.gridflex {
+  display: grid
+}
+
+
+
+
+@media (min-width: 80rem) {
+  .gridflex { 
+    display: flex;
+  }
+}

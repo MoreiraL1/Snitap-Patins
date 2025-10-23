@@ -1,5 +1,6 @@
 header {
   padding: .75rem 1.5rem;
+  margin-inline: auto;
 
   display: flex;
   align-items: center;

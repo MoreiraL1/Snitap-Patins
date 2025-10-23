@@ -14,7 +14,6 @@ section.hero {
     height: 5rem;
     width: min-content;
     vertical-align: bottom;
-    border: 2px solid red;
   }
 
   & h1 span:nth-child(1), h1 span:nth-child(4) {
@@ -33,6 +32,44 @@ section.hero {
     display: block;
 
     animation: slideup 6s infinite ease;
+  }
+
+  & .buttons {
+    gap: 2rem;
+    margin-top: 3rem;
+
+    & .button {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+
+      border-radius: 5rem;
+      
+      transition: scale 350ms;
+
+      &.buy {
+        padding: 1.5rem 3rem;
+        background-color: var(--snitap-sun);
+      }
+      &.play span {
+        padding: 1.5rem;
+        border-radius: 50%;
+        background-color: white;
+        display: flex;
+      }
+      &:hover {
+        scale:1.1;
+      }
+
+      & .shadow {
+        box-shadow: 
+        0 2px 5px rgb(0 0 0 /.1),
+        0 9px 9px rgb(0 0 0 / .9),
+        0 20px 12px rgb(0 0 0 / .05)
+        0 36px 15px rgb(0 0 0 / .01);
+      }
+
+    }
   }
 
 
@@ -63,17 +100,17 @@ section.hero {
   }
   /*saudével in */
   56% {
-    transform: translatey(cal(-10rem -15px));
+    transform: translateY(calc(-10rem - 15px));
   }
   58% {
-    transform: translateY(cal(-10rem + 10px));
+    transform: translateY(calc(-10rem + 10px));
   }
 
   60% {
-    transform: translateY(cal(-10rem - 5px));
+    transform: translateY(calc(-10rem - 5px));
   }
   62% {
-    transform: translateY(cal(-10rem + 5px));
+    transform: translateY(calc(-10rem + 5px));
   }
   
   66%, 88% {
@@ -81,17 +118,17 @@ section.hero {
   }
   /*radical in*/
   89% {
-    transform: translatey(cal(-15rem -15px));
+    transform: translatey(calc(-15rem - 15px));
   }
   91% {
-    transform: translateY(cal(-15rem + 10px));
+    transform: translateY(calc(-15rem + 10px));
   }
 
   93% {
-    transform: translateY(cal(-15rem - 5px));
+    transform: translateY(calc(-15rem - 5px));
   }
   95% {
-    transform: translateY(cal(-15rem + 5px));
+    transform: translateY(calc(-15rem + 5px));
   }
   100% {
     transform: translateY(-15rem);
