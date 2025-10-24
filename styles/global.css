@@ -31,7 +31,7 @@
   --text-span: 500 .875rem/150% var(--font-montserrat)
 }
 body {
-  border: 2px solid blue;
+
 }
 html {
   font: var(--button-label)
