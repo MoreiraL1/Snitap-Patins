@@ -2,8 +2,6 @@
   width: 100%;
   padding-block: 2.5rem;
   overflow: hidden;
-  margin-inline: auto;
-  
 
   & .scroller {
 
@@ -42,4 +40,11 @@
   to {
     transform: translateX(-132px);
   }
+}
+
+@media (min-width: 80rem) {
+.banner {
+  max-width: 80rem;
+  margin-inline: auto;
+}
 }
